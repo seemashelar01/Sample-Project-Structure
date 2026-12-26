@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">My Application</string>
+    <string name="login_title">Login Page</string>
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="show_password">Show Password</string>
+    <string name="login">Login</string>
+    <string name="login_error">Invalid Username or Password</string>
+    <string name="student_title">Student Registration</string>
+    <string name="student_name">Student Name</string>
+    <string name="roll_number">Roll Number</string>
+    <string name="student_class">Class</string>
+    <string name="email">Email Address</string>
+    <string name="mobile">Mobile Number</string>
+    <string name="submit">Submit</string>
+    <string name="error_empty">Please fill all fields</string>
+    <string name="error_email">Please enter a valid email address</string>
+    <string name="error_mobile">Mobile number must be 10 digits</string>
+    <string name="error_duplicate">This roll number is already registered</string>
+    <string name="register_success">Student Registered Successfully!</string>
+</resources>
